@@ -1,157 +1,194 @@
-```bash
-$ whoami
-```
+<!-- ═══════════════════════ HERO ═══════════════════════ -->
 
-# `aditya-gaikwad@github:~$`
+<div align="center">
 
-**Systems Engineering · AI/ML · Data Science · Software Development**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:161b22,100:238636&height=200&section=header&text=ADITYA%20GAIKWAD&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Systems%20Engineering%20%7C%20AI%2FML%20%7C%20Data%20Science&descAlignY=58&descSize=16" width="100%" />
 
-```text
-┌──────────────────────────────────────────────────────────────┐
-│  SYSTEMS THINKER                                             │
-│  ENGINEERING BUILDER                                         │
-│  AI / DATA ENTHUSIAST                                        │
-└──────────────────────────────────────────────────────────────┘
-```
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Engineering+systems+that+solve+real+problems;Exploring+AI%2FML+%26+data-driven+systems;Building+backend+architecture+%26+full-stack+apps;Curious+about+cybersecurity+%26+quant+finance" alt="Typing SVG" />
+</a>
 
-I'm Aditya Gaikwad — an engineering student interested in understanding how complex systems work, designing reliable software, and exploring the intersection of computing, data, and intelligent systems.
+<br/>
 
-My core direction is **systems engineering**: backend architecture, databases, concurrency, distributed components, and problem-solving.
+[![GitHub](https://img.shields.io/badge/GitHub-adi32prime-181717?style=for-the-badge&logo=github)](https://github.com/adi32prime)
+[![Profile Views](https://komarev.com/ghpvc/?username=adi32prime&style=for-the-badge&color=238636)](https://github.com/adi32prime)
+[![Repositories](https://img.shields.io/badge/Focus-Engineering-58A6FF?style=for-the-badge&logo=codefactor&logoColor=white)](https://github.com/adi32prime?tab=repositories)
 
-Alongside that, I'm building my knowledge in **Artificial Intelligence, Machine Learning, and Data Science**. I'm also curious about cybersecurity, quantitative finance, and the mathematics behind technology-driven decision-making.
-
-I enjoy full-stack development too — especially turning ideas into working applications.
+</div>
 
 ---
 
-## `$ cat /etc/engineering-focus`
+## `> whoami`
 
-| Area | Focus |
-|---|---|
-| Systems Engineering | Architecture, backend services, concurrency, system design |
-| AI / Machine Learning | Predictive models, intelligent systems, applied ML |
-| Data Science | Data analysis, experimentation, extracting insights |
-| Cybersecurity | Security fundamentals, secure systems, infrastructure |
-| Quantitative Finance | Mathematical modelling, algorithms, financial data |
-| Full-Stack Development | Building end-to-end applications and practical tools |
+```yaml
+name: Aditya Gaikwad
+username: adi32prime
+identity: Systems Engineering
+interests:
+  - Artificial Intelligence & Machine Learning
+  - Data Science & Predictive Modelling
+  - Backend & Distributed Systems
+  - Cybersecurity
+  - Quantitative Finance
+  - Full-Stack Development
+philosophy: "Understand deeply. Engineer thoughtfully. Build continuously."
+```
+
+I'm an engineering student fascinated by the way software, data, algorithms, and infrastructure come together to create intelligent systems.
+
+My strongest direction is **systems engineering** — backend architecture, database design, concurrency, service integration, and building reliable applications.
+
+I'm also exploring **AI/ML and Data Science**, with interests in predictive modelling, data-driven decision-making, cybersecurity, and quantitative finance.
+
+I build full-stack applications because I enjoy taking an idea from architecture to implementation.
+
+## `> areas_of_interest`
+
+<div align="center">
+
+| <img src="https://img.shields.io/badge/01-Systems-58A6FF?style=flat-square"/> | <img src="https://img.shields.io/badge/02-AI%20%2F%20ML-BC8CFF?style=flat-square"/> | <img src="https://img.shields.io/badge/03-Data%20Science-3FB950?style=flat-square"/> |
+|:---:|:---:|:---:|
+| Backend architecture, concurrency, distributed components | Intelligent systems, predictive modelling, applied ML | Statistics, data analysis, experimentation |
+| <img src="https://img.shields.io/badge/04-Cybersecurity-F0883E?style=flat-square"/> | <img src="https://img.shields.io/badge/05-Quant%20Finance-D2A8FF?style=flat-square"/> | <img src="https://img.shields.io/badge/06-Full%20Stack-79C0FF?style=flat-square"/> |
+|:---:|:---:|:---:|
+| Secure applications and infrastructure | Algorithms, mathematical modelling, financial data | End-to-end application development |
+
+</div>
 
 ---
 
-## `$ ls ./featured-projects`
+## `> featured_projects`
 
-### 01. Smart Campus — Lab & Resource Optimizer
-`Java` `Node.js` `React` `MySQL` `REST APIs` `SSE`
+<div align="center">
 
-A multi-component campus resource management system designed to coordinate lab scheduling, resource allocation, booking workflows, and waitlist management.
+<a href="https://github.com/adi32prime/smart-campus">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=adi32prime&repo=smart-campus&theme=github_dark&hide_border=true" />
+</a>
+<a href="https://github.com/adi32prime/aquasentinel">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=adi32prime&repo=aquasentinel&theme=github_dark&hide_border=true" />
+</a>
+<a href="https://github.com/adi32prime/ocean-optima">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=adi32prime&repo=ocean-optima&theme=github_dark&hide_border=true" />
+</a>
 
-**Engineering concepts explored:**
-- Multi-service architecture with independently deployed components.
-- Backend-for-Frontend (BFF) orchestration.
-- Server-Sent Events for real-time notifications.
+</div>
+
+### 01 / Smart Campus — Lab & Resource Optimizer
+
+`JAVA` `NODE.JS` `REACT` `MYSQL` `REST` `SSE`
+
+A multi-engine campus resource management system for lab scheduling, bookings, resource allocation, and waitlist management.
+
+- Multi-service architecture and BFF orchestration.
+- Real-time notifications using Server-Sent Events.
 - MySQL transactions, stored procedures, and identity relationships.
-- Concurrency control using row-level locking.
+- Concurrency control with row-level locking.
 - Duplicate booking prevention and waitlist promotion.
-- Priority-based scheduling and database consistency.
+- Admin dashboard, reports, and audit-log workflows.
 
-**My contribution:** Worked on the Team D frontend/backend integration, including admin dashboard functionality, reporting, audit-log workflows, and system integration.
+**My work:** Team D frontend/backend integration, admin dashboard functionality, reporting, audit logs, and system integration.
 
----
+### 02 / AquaSentinel — Oil Spill Intelligence
 
-### 02. AquaSentinel — Oil Spill Intelligence
-`Python` `Jupyter Notebook` `Data Analysis` `AI/ML`
+`PYTHON` `JUPYTER` `DATA ANALYSIS` `AI/ML`
 
-An exploratory project focused on oil-spill intelligence and maritime monitoring.
+An exploratory maritime intelligence prototype focused on oil-spill monitoring and incident analysis.
 
-**Areas explored:**
 - Oil-spill detection workflows.
 - Drift hindcasting and movement analysis.
 - AIS-based vessel attribution.
-- Data-driven analysis for maritime incident investigation.
+- Data-driven maritime incident investigation.
 
----
+### 03 / Ocean Optima — Intelligent Fleet Optimization
 
-### 03. Ocean Optima — Intelligent Fleet Optimization
-`AI/ML` `Predictive Modelling` `Optimization`
+`AI/ML` `PREDICTIVE MODELLING` `OPTIMIZATION`
 
-A project developed around the challenge of improving fleet efficiency and supporting greener maritime operations.
+A project focused on improving maritime fuel efficiency and supporting greener fleet operations.
 
-**Core direction:**
 - Quantum-inspired fuel-consumption prediction.
 - Green fleet optimization.
-- Data-driven approaches to operational efficiency.
+- Data-driven operational efficiency.
 
 ---
 
-## `$ tree ./technical-stack`
+## `> tech_stack`
 
-```text
-.
-├── programming
-│   ├── Java
-│   ├── JavaScript
-│   ├── Python
-│   └── C
-│
-├── backend-and-systems
-│   ├── Node.js
-│   ├── Express
-│   ├── REST APIs
-│   ├── Server-Sent Events
-│   └── Concurrency & Transactions
-│
-├── frontend
-│   ├── React
-│   ├── Vite
-│   └── Tailwind CSS
-│
-├── databases
-│   ├── MySQL
-│   ├── SQL
-│   ├── Stored Procedures
-│   └── Relational Data Modelling
-│
-├── tools-and-platforms
-│   ├── Git & GitHub
-│   ├── Docker
-│   ├── Vercel
-│   └── Render
-│
-└── exploration
-    ├── AI / Machine Learning
-    ├── Data Science
-    ├── Cybersecurity
-    └── Quantitative Finance
-```
+<div align="center">
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=java,python,js,c&theme=dark" />
+
+### Backend & Systems
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,docker&theme=dark" />
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark" />
+
+### Databases & Tools
+
+<img src="https://skillicons.dev/icons?i=mysql,git,github,linux,vscode&theme=dark" />
+
+</div>
 
 ---
 
-## `$ cat ./current-learning.md`
+## `> github_analytics`
 
-I'm continuously expanding my technical foundation.
+<div align="center">
 
-- **Systems:** distributed systems, system design, networking, operating systems, and database internals.
-- **AI/ML:** machine learning fundamentals, model development, and practical applications.
-- **Data Science:** statistics, data analysis, visualization, and predictive modelling.
-- **Cybersecurity:** networking fundamentals, application security, and secure software practices.
-- **Quant Finance:** probability, statistics, algorithms, and computational approaches to financial markets.
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=adi32prime&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true" />
 
----
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adi32prime&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
 
-## `$ git log --oneline --graph`
+<br/>
 
-I believe in building things, understanding the engineering behind them, and learning through experimentation.
+<img src="https://streak-stats.demolab.com?user=adi32prime&theme=github-dark-blue&hide_border=true" width="75%" />
 
-My GitHub is where I document projects, explore technical ideas, and keep improving as an engineer.
-
-```bash
-$ echo "Think in systems. Build with purpose. Learn continuously."
-```
+</div>
 
 ---
 
-## `$ exit`
+## `> contribution_activity`
 
-**Connect with me**
+<div align="center">
 
-- GitHub: [@adi32prime](https://github.com/adi32prime)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=adi32prime&theme=github-compact&hide_border=true&area=true" width="100%" />
 
+</div>
+
+---
+
+## `> currently_exploring`
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Systems-Distributed%20Architecture-58A6FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI%2FML-Machine%20Learning-BC8CFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Data-Statistics%20%26%20Analytics-3FB950?style=flat-square"/>
+<img src="https://img.shields.io/badge/Security-Application%20Security-F0883E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Finance-Quantitative%20Research-D2A8FF?style=flat-square"/>
+
+</div>
+
+---
+
+## `> connect`
+
+<div align="center">
+
+<a href="https://github.com/adi32prime">
+<img src="https://img.shields.io/badge/GitHub-adi32prime-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<br/><br/>
+
+**Interested in systems, intelligent software, data, and engineering ideas.**
+
+*"Think in systems. Explore beyond boundaries. Build things that matter."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:238636,100:0d1117&height=100&section=footer" width="100%" />
+
+</div>
