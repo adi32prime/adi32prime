@@ -1,151 +1,157 @@
-# 👋 Hey, I'm Aditya Gaikwad!
+```bash
+$ whoami
+```
 
-<div align="center">
+# `aditya-gaikwad@github:~$`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer;Computer+Science+Engineering+Student;Full+Stack+Development+Enthusiast;Building+Ideas+Into+Reality" alt="Typing SVG" />
+**Systems Engineering · AI/ML · Data Science · Software Development**
 
-<br/>
+```text
+┌──────────────────────────────────────────────────────────────┐
+│  SYSTEMS THINKER                                             │
+│  ENGINEERING BUILDER                                         │
+│  AI / DATA ENTHUSIAST                                        │
+└──────────────────────────────────────────────────────────────┘
+```
 
-**Aspiring Software Developer | Full Stack Development Enthusiast**
+I'm Aditya Gaikwad — an engineering student interested in understanding how complex systems work, designing reliable software, and exploring the intersection of computing, data, and intelligent systems.
 
-[![GitHub](https://img.shields.io/badge/GitHub-adi32prime-181717?style=for-the-badge&logo=github)](https://github.com/adi32prime)
-[![Profile Views](https://komarev.com/ghpvc/?username=adi32prime&style=for-the-badge&color=0e75b6)](https://github.com/adi32prime)
+My core direction is **systems engineering**: backend architecture, databases, concurrency, distributed components, and problem-solving.
 
-</div>
+Alongside that, I'm building my knowledge in **Artificial Intelligence, Machine Learning, and Data Science**. I'm also curious about cybersecurity, quantitative finance, and the mathematics behind technology-driven decision-making.
 
----
-
-## 🚀 About Me
-
-- 🎓 Computer Science & Engineering Student
-- 💻 Passionate about software development and problem-solving.
-- 🌱 Exploring Full Stack Development and backend engineering.
-- 🔭 Building practical applications and real-world projects.
-- ⚡ Interested in algorithms, databases and system design.
-- 🎯 Always learning, experimenting and improving.
+I enjoy full-stack development too — especially turning ideas into working applications.
 
 ---
 
-## 💻 Tech Stack & Tools
+## `$ cat /etc/engineering-focus`
 
-### Programming Languages
-<p>
-<img src="https://skillicons.dev/icons?i=java,c,js" />
-</p>
-
-### Frontend Development
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite" />
-</p>
-
-### Backend Development
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-### Database & Tools
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,postman,vercel" />
-</p>
+| Area | Focus |
+|---|---|
+| Systems Engineering | Architecture, backend services, concurrency, system design |
+| AI / Machine Learning | Predictive models, intelligent systems, applied ML |
+| Data Science | Data analysis, experimentation, extracting insights |
+| Cybersecurity | Security fundamentals, secure systems, infrastructure |
+| Quantitative Finance | Mathematical modelling, algorithms, financial data |
+| Full-Stack Development | Building end-to-end applications and practical tools |
 
 ---
 
-## 🌟 Featured Projects
+## `$ ls ./featured-projects`
 
-<table>
-<tr>
-<td width="50%">
+### 01. Smart Campus — Lab & Resource Optimizer
+`Java` `Node.js` `React` `MySQL` `REST APIs` `SSE`
 
-### 🏫 Smart Campus Lab & Resource Optimizer
+A multi-component campus resource management system designed to coordinate lab scheduling, resource allocation, booking workflows, and waitlist management.
 
-A campus resource management platform for booking laboratories, classrooms and conference halls.
+**Engineering concepts explored:**
+- Multi-service architecture with independently deployed components.
+- Backend-for-Frontend (BFF) orchestration.
+- Server-Sent Events for real-time notifications.
+- MySQL transactions, stored procedures, and identity relationships.
+- Concurrency control using row-level locking.
+- Duplicate booking prevention and waitlist promotion.
+- Priority-based scheduling and database consistency.
 
-**Highlights**
-- Priority-based scheduling
-- Automated waitlist promotion
-- Shortest-path campus navigation
-- Real-time SSE notifications
-
-**Stack:** React, Java, Node.js, MySQL
-
-[View Repository →](https://github.com/adi32prime/smart-campus)
-
-</td>
-<td width="50%">
-
-### 🌊 AquaSentinel
-
-An oil spill detection and maritime monitoring prototype.
-
-**Highlights**
-- Oil spill detection
-- Drift hindcasting
-- AIS-based vessel attribution
-
-**Stack:** Python, Jupyter Notebook
-
-[View Repository →](https://github.com/adi32prime/aquasentinel)
-
-</td>
-</tr>
-<tr>
-<td colspan="2">
-
-### 🚗 Ocean Optima
-
-Quantum-inspired fuel consumption prediction and green fleet optimization project for SIH26138.
-
-[View Repository →](https://github.com/adi32prime/ocean-optima)
-
-</td>
-</tr>
-</table>
+**My contribution:** Worked on the Team D frontend/backend integration, including admin dashboard functionality, reporting, audit-log workflows, and system integration.
 
 ---
 
-## 📊 GitHub Statistics
+### 02. AquaSentinel — Oil Spill Intelligence
+`Python` `Jupyter Notebook` `Data Analysis` `AI/ML`
 
-<div align="center">
+An exploratory project focused on oil-spill intelligence and maritime monitoring.
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=adi32prime&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adi32prime&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=adi32prime&theme=tokyonight&hide_border=true" />
-
-</div>
+**Areas explored:**
+- Oil-spill detection workflows.
+- Drift hindcasting and movement analysis.
+- AIS-based vessel attribution.
+- Data-driven analysis for maritime incident investigation.
 
 ---
 
-## 📈 Contribution Graph
+### 03. Ocean Optima — Intelligent Fleet Optimization
+`AI/ML` `Predictive Modelling` `Optimization`
 
-<div align="center">
+A project developed around the challenge of improving fleet efficiency and supporting greener maritime operations.
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=adi32prime&theme=tokyo-night&hide_border=true" />
-
-</div>
-
----
-
-## 🎯 Current Focus
-
-- Strengthening Data Structures & Algorithms.
-- Improving Java and backend development.
-- Exploring scalable web application architecture.
-- Building projects and contributing to GitHub.
+**Core direction:**
+- Quantum-inspired fuel-consumption prediction.
+- Green fleet optimization.
+- Data-driven approaches to operational efficiency.
 
 ---
 
-## 🤝 Let's Connect
+## `$ tree ./technical-stack`
 
-<div align="center">
+```text
+.
+├── programming
+│   ├── Java
+│   ├── JavaScript
+│   ├── Python
+│   └── C
+│
+├── backend-and-systems
+│   ├── Node.js
+│   ├── Express
+│   ├── REST APIs
+│   ├── Server-Sent Events
+│   └── Concurrency & Transactions
+│
+├── frontend
+│   ├── React
+│   ├── Vite
+│   └── Tailwind CSS
+│
+├── databases
+│   ├── MySQL
+│   ├── SQL
+│   ├── Stored Procedures
+│   └── Relational Data Modelling
+│
+├── tools-and-platforms
+│   ├── Git & GitHub
+│   ├── Docker
+│   ├── Vercel
+│   └── Render
+│
+└── exploration
+    ├── AI / Machine Learning
+    ├── Data Science
+    ├── Cybersecurity
+    └── Quantitative Finance
+```
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/adi32prime)
+---
 
-**Thanks for visiting my profile!**
+## `$ cat ./current-learning.md`
 
-⭐ If you find my projects interesting, feel free to explore and connect!
+I'm continuously expanding my technical foundation.
 
-</div>
+- **Systems:** distributed systems, system design, networking, operating systems, and database internals.
+- **AI/ML:** machine learning fundamentals, model development, and practical applications.
+- **Data Science:** statistics, data analysis, visualization, and predictive modelling.
+- **Cybersecurity:** networking fundamentals, application security, and secure software practices.
+- **Quant Finance:** probability, statistics, algorithms, and computational approaches to financial markets.
+
+---
+
+## `$ git log --oneline --graph`
+
+I believe in building things, understanding the engineering behind them, and learning through experimentation.
+
+My GitHub is where I document projects, explore technical ideas, and keep improving as an engineer.
+
+```bash
+$ echo "Think in systems. Build with purpose. Learn continuously."
+```
+
+---
+
+## `$ exit`
+
+**Connect with me**
+
+- GitHub: [@adi32prime](https://github.com/adi32prime)
+
